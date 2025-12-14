@@ -1,0 +1,20 @@
+{
+  "name": "simple-agent-communication",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Simple example of A2A agent communication",
+  "scripts": {
+    "server": "tsx server.ts",
+    "client": "tsx client.ts"
+  },
+  "dependencies": {
+    "@a2a-js/sdk": "file:../../",
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.13.14"
+  }
+}
